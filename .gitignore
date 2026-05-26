@@ -1,0 +1,19 @@
+# Environnements
+.conda/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+
+# CatBoost
+catboost_info/
+
+# Dataset
+2016_Building_Energy_Benchmarking*.csv
+
+# Fichiers inutiles
+activate
+poetry.lock
+Champs_et_significations.xlsx
+
+# Variables d'environnement
+.env

@@ -1,0 +1,19 @@
+service: "service:BuildingConsumptionService"
+
+labels:
+  project: "building-consumptio-prediction-api"
+  stage: "dev"
+
+include:
+  - "service.py"
+  - "validation.py"
+
+models:
+  - "building_consumption_cb_api:latest"
+
+python:
+  requirements_txt: "./requirements.txt"
+
+docker:
+  distro: "debian"
+  python_version: "3.11"

@@ -1,0 +1,28 @@
+[project]
+name = "building-consumption-api"
+version = "0.1.0"
+description = "API for building consumption prediction"
+authors = [
+    {name = "Vincent Boulard",email = "vincent.t.boulard@gmail.com"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "bentoml (>=1.4.30,<2.0.0)",
+    "pandas (>=2.3.3,<3.0.0)",
+    "scikit-learn (>=1.7.0,<1.8.0)",
+    "pydantic (>=2.12.5,<3.0.0)",
+    "catboost (>=1.2.8,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.0.2,<10.0.0)",
+    "ruff (>=0.14.10,<0.15.0)"
+]
