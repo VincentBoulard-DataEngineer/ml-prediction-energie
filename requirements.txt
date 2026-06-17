@@ -1,7 +1,7 @@
 a2wsgi==1.10.10 ; python_version >= "3.11"
 aiohappyeyeballs==2.6.1 ; python_version >= "3.11"
 aiohttp-asgi-connector==1.1.2 ; python_version >= "3.11"
-aiohttp==3.13.3 ; python_version >= "3.11"
+aiohttp==3.14.1 ; python_version >= "3.11"
 aiosignal==1.4.0 ; python_version >= "3.11"
 aiosqlite==0.22.1 ; python_version >= "3.11"
 annotated-types==0.7.0 ; python_version >= "3.11"
